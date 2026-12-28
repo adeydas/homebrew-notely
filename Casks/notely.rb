@@ -1,6 +1,6 @@
 cask "notely" do
-  version "9.34.0,191"
-  sha256 "dfa65fb9cae1b23e07156a7f726c35c44850ac8dafd8c5009793799a33589551"
+  version "9.35.0,192"
+  sha256 "8382dba3474e516c5ed7de37b5bbfff5a7e2ecfb85a215b87ab80832a7d2a3f8"
 
   url "https://notelyapp.ca/downloads/releases/#{version.csv.first}/#{version.csv.second}/Notely.dmg"
   name "Notely"
@@ -13,7 +13,7 @@ cask "notely" do
   end
 
   auto_updates true
-  depends_on macos: :sequoia
+  depends_on macos: :tahoe
 
   app "Notely.app"
 end
