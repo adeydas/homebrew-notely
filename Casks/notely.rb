@@ -1,6 +1,6 @@
 cask "notely" do
-  version "9.41.0,198"
-  sha256 "c0c2890f5b3186b78e39d241296c14899130b9f1ee163cb1d379372bcb8cce98"
+  version "9.42.0,199"
+  sha256 "9f5f9e2c92de51ee94304a720227d44c77c0410c1a7a0b36a50e2c950af8dc1c"
 
   url "https://notelyapp.ca/downloads/releases/#{version.csv.first}/#{version.csv.second}/Notely.dmg"
   name "Notely"
